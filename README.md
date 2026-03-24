@@ -169,7 +169,7 @@ Runs on: http://localhost:3000
 
 ## 👨‍💻 Author
 
-**P Satya Raj Kumar**
+**S. Abhinav**
 
 ---
 
